@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Quang Thái & Trịnh Thanh 💕</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <main class="content">
+      <header class="hero">
+        <h1>Quang Thái & Trịnh Thanh 💖</h1>
+        <p class="sub">Lễ thành hôn được tổ chức vào hồi 14h00, Chủ nhật ngày 26/10/2025 tức ngày 06 tháng 09 năm ất tỵ, tại gia đình nhà trai Thôn Thượng Kỳ Tây, Xã Đồng Thịnh, Tỉnh Ninh Bình. Sự hiện diện của Quý vị là niềm vinh hạnh cho gia đình chúng tôi!</p>
+      </header>
+
+      <section class="controls">
+        <label for="fileInput" class="upload-label">📸 Tải ảnh lên</label>
+        <input type="file" id="fileInput" accept="image/*" multiple>
+        <div class="music-control">
+          <audio id="bg-music" src="music.mp3" loop></audio>
+          <button id="music-toggle">▶️ Phát nhạc nền</button>
+        </div>
+      </section>
+
+      <section class="gallery" id="gallery">
+        <!-- Ảnh mặc định: để bạn thay bằng ảnh thực tế trong folder images/ -->
+        <img src="images/photo1.jpg" alt="Ảnh cưới 1">
+        <img src="images/photo2.jpg" alt="Ảnh cưới 2">
+        <img src="images/photo3.jpg" alt="Ảnh cưới 3">
+      </section>
+
+      <section class="map">
+        <h2>Địa điểm</h2>
+        <div class="map-wrap">
+          <iframe
+            src="https://www.google.com/maps?q=Thon%20Thuong%20Ky%20Tay,%20Dong%20Thinh,%20Ninh%20Binh&output=embed"
+            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </section>
+
+      <footer class="site-footer">
+        <p>💍 Quang Thái & Trịnh Thanh — Lưu giữ tình yêu 💍</p>
+      </footer>
+    </main>
+
+    <aside class="sidebar">
+      <div class="comment-box">
+        <h3>Lời chúc</h3>
+        <div class="comment-form">
+          <input type="text" id="comment-name" placeholder="Tên của bạn" maxlength="50">
+          <textarea id="comment-text" placeholder="Viết lời chúc..." rows="3" maxlength="500"></textarea>
+          <button id="send-comment">Gửi lời chúc</button>
+        </div>
+        <div id="comments" class="comments"></div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Firebase SDK (compat mode để code đơn giản hơn) -->
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.22.2/firebase-database-compat.js"></script>
+
+  <!-- file chứa biến firebaseConfig (bạn dán config thật vào file này) -->
+  <script src="firebase-config.js"></script>
+
+  <script src="script.js"></script>
+</body>
+</html>
